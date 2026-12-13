@@ -561,7 +561,7 @@
   },
   {
     "id": 57,
-    "artist": "Flo Morrisey and Matthew E. White",
+    "artist": "Flo Morrissey and Matthew E. White",
     "title": "Grease",
     "album": "Gentlewoman, Ruby Man",
     "year": 2017,
@@ -1334,7 +1334,7 @@
     "artist": "The Byrds",
     "title": "Chestnut Mare",
     "album": "Untitled",
-    "year": 1979,
+    "year": 1970,
     "time": 308,
     "challenge": "Animal",
     "chooser": "Derek"
@@ -1374,7 +1374,7 @@
     "artist": "Billy Bragg",
     "title": "Full English Brexit",
     "album": "Bridges Not Walls",
-    "year": 1970,
+    "year": 2017,
     "time": 243,
     "challenge": "Brexit",
     "chooser": "Derek"
@@ -1394,7 +1394,7 @@
     "artist": "Kaiser Chiefs",
     "title": "I Predict a Riot",
     "album": "Employment",
-    "year": 1980,
+    "year": 2005,
     "time": 232,
     "challenge": "Brexit",
     "chooser": "David"
@@ -3351,7 +3351,7 @@
   },
   {
     "id": 336,
-    "artist": "High Flying Birds",
+    "artist": "Noel Gallagher's High Flying Birds",
     "title": "AKA... What a Life!",
     "album": "Noel Gallagher's High Flying Birds",
     "year": 2011,
@@ -4631,7 +4631,7 @@
   },
   {
     "id": 464,
-    "artist": "Soul II Soul festuring Caron Wheeler",
+    "artist": "Soul II Soul featuring Caron Wheeler",
     "title": "Back to Life (However Do You Want Me)",
     "album": "Club Classics Vol. One",
     "year": 1989,
@@ -4694,7 +4694,7 @@
     "artist": "Elvis Costello and the Attractions",
     "title": "Party Girl",
     "album": "Armed Forces",
-    "year": 1964,
+    "year": 1979,
     "time": 200,
     "challenge": "Party",
     "chooser": "Paul"
@@ -4714,7 +4714,7 @@
     "artist": "Grace Jones",
     "title": "Party Girl",
     "album": "Inside Story",
-    "year": 1964,
+    "year": 1986,
     "time": 222,
     "challenge": "Party",
     "chooser": "Gary"
@@ -5081,7 +5081,7 @@
   },
   {
     "id": 509,
-    "artist": "Suzy Boguss and Chet Atkins",
+    "artist": "Suzy Bogguss and Chet Atkins",
     "title": "When She Smiled At Him",
     "album": "Simpatico",
     "year": 1994,
@@ -5281,7 +5281,7 @@
   },
   {
     "id": 529,
-    "artist": "Barbara Dixon",
+    "artist": "Barbara Dickson",
     "title": "Here, There and Everywhere",
     "album": "Nothing's Gonna Change My World: The Songs of Lennon, McCartney and Harrison",
     "year": 2006,
@@ -5721,7 +5721,7 @@
   },
   {
     "id": 573,
-    "artist": "Ian and Slyvia",
+    "artist": "Ian and Sylvia",
     "title": "Four Strong Winds",
     "album": "Four Strong Winds",
     "year": 1963,
@@ -7024,7 +7024,7 @@
     "artist": "Snap!",
     "title": "The Power",
     "album": "World Power",
-    "year": 1983,
+    "year": 1990,
     "time": 227,
     "challenge": "Round10",
     "chooser": "Paul"
@@ -7282,7 +7282,7 @@
   {
     "id": 729,
     "artist": "Junior Murvin",
-    "title": "Police anda Thieves",
+    "title": "Police and Thieves",
     "album": "Police and Thieves",
     "year": 1976,
     "time": 244,
