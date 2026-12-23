@@ -312,8 +312,8 @@ function render() {
       <td>${esc(s.artist)}</td>
       <td>${esc(s.title)}</td>
       <td>${esc(s.album)}</td>
-      <td class="num">${s.year}</td>
-      <td class="num">${fmtTime(s.time)}</td>
+      <td>${s.year}</td>
+      <td>${fmtTime(s.time)}</td>
       <td>${esc(s.chooser)}</td>
       <td data-drill="challenge" data-value="${esc(s.challenge)}" style="cursor:pointer;text-decoration:underline">${esc(s.challenge)}</td>
     </tr>`).join('');
@@ -342,8 +342,8 @@ function restoreSongHeaders() {
     { key: 'artist', label: 'Artist' },
     { key: 'title', label: 'Title' },
     { key: 'album', label: 'Album' },
-    { key: 'year', label: 'Year', num: true },
-    { key: 'time', label: 'Time', num: true },
+    { key: 'year', label: 'Year' },
+    { key: 'time', label: 'Time' },
     { key: 'chooser', label: 'Chooser' },
     { key: 'challenge', label: 'Challenge' }
   ];
