@@ -10288,5 +10288,1255 @@
     "time": 270,
     "challenge": "Robert Craven",
     "chooser": "Paul"
+  },
+  {
+    "id": 1030,
+    "artist": "Buddy Holly",
+    "title": "Words of Love",
+    "album": "Buddy Holly",
+    "year": 1958,
+    "time": 116,
+    "challenge": "Desert Island Disc 1",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1031,
+    "artist": "Kate Bush",
+    "title": "Running Up That Hill (A Deal with God)",
+    "album": "The Hounds of Love",
+    "year": 1985,
+    "time": 298,
+    "challenge": "Desert Island Disc 1",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1032,
+    "artist": "The Rolling Stones",
+    "title": "Miss You",
+    "album": "Some Girls",
+    "year": 1978,
+    "time": 288,
+    "challenge": "Desert Island Disc 1",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1033,
+    "artist": "The Beatles",
+    "title": "Taxman",
+    "album": "Revolver",
+    "year": 1966,
+    "time": 159,
+    "challenge": "Desert Island Disc 1",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1034,
+    "artist": "The Jam",
+    "title": "Down in the Tube Station at Midnight",
+    "album": "All Mod Cons",
+    "year": 1978,
+    "time": 243,
+    "challenge": "Desert Island Disc 1",
+    "chooser": "David"
+  },
+  {
+    "id": 1035,
+    "artist": "Danny Kaye",
+    "title": "Wonderful Copenhagen",
+    "album": "Hans Christian Andersen",
+    "year": 1953,
+    "time": 129,
+    "challenge": "Before you were born",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1036,
+    "artist": "U2",
+    "title": "40",
+    "album": "War",
+    "year": 1983,
+    "time": 155,
+    "challenge": "Before you were born",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1037,
+    "artist": "George Shearing",
+    "title": "Lullaby of Birdland",
+    "album": "Single",
+    "year": 1952,
+    "time": 161,
+    "challenge": "Before you were born",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1038,
+    "artist": "Robert Johnson",
+    "title": "Sweet Home Chicago",
+    "album": "Single",
+    "year": 1936,
+    "time": 179,
+    "challenge": "Before you were born",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1039,
+    "artist": "Johnny Kidd & the Pirates",
+    "title": "Shakin' All Over",
+    "album": "Yes Sir, That's My Baby",
+    "year": 1960,
+    "time": 135,
+    "challenge": "Before you were born",
+    "chooser": "David"
+  },
+  {
+    "id": 1040,
+    "artist": "The Beatles",
+    "title": "I'll Be Back",
+    "album": "A Hard Day's Night",
+    "year": 1964,
+    "time": 140,
+    "challenge": "Desert Island Disc 2",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1041,
+    "artist": "The Jam",
+    "title": "Man in the Corner Shop",
+    "album": "Sound Affects",
+    "year": 1980,
+    "time": 192,
+    "challenge": "Desert Island Disc 2",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1042,
+    "artist": "Steve Harley & Cockney Rebel",
+    "title": "Mr. Raffles (Man, It Was Mean)",
+    "album": "The Best Years of Our Lives",
+    "year": 1975,
+    "time": 274,
+    "challenge": "Desert Island Disc 2",
+    "chooser": "David"
+  },
+  {
+    "id": 1043,
+    "artist": "Bob Dylan",
+    "title": "Simple Twist of Fate",
+    "album": "Blood on the Tracks",
+    "year": 1975,
+    "time": 259,
+    "challenge": "Desert Island Disc 2",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1044,
+    "artist": "Queen",
+    "title": "The March of the Black Queen",
+    "album": "Queen II",
+    "year": 1974,
+    "time": 393,
+    "challenge": "Desert Island Disc 2",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1045,
+    "artist": "Fess Parker",
+    "title": "The Ballad of Davy Crockett",
+    "album": "Single",
+    "year": 1955,
+    "time": 134,
+    "challenge": "Years 0-10",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1046,
+    "artist": "Cream",
+    "title": "Crossroads",
+    "album": "Wheels of Fire",
+    "year": 1968,
+    "time": 253,
+    "challenge": "Years 0-10",
+    "chooser": "David"
+  },
+  {
+    "id": 1047,
+    "artist": "Norman Greenbaum",
+    "title": "Spirit in the Sky",
+    "album": "Spirit in the Sky",
+    "year": 1969,
+    "time": 242,
+    "challenge": "Years 0-10",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1048,
+    "artist": "Bonzo Dog Doo-Dah Band",
+    "title": "I'm the Urban Spaceman",
+    "album": "Tadpoles",
+    "year": 1968,
+    "time": 143,
+    "challenge": "Years 0-10",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1049,
+    "artist": "David Bowie",
+    "title": "I Dig Everything",
+    "album": "Single",
+    "year": 1966,
+    "time": 165,
+    "challenge": "Years 0-10",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1050,
+    "artist": "Bob Dylan",
+    "title": "Bob Dylan's 115th Dream",
+    "album": "Bringing It All Back Home",
+    "year": 1965,
+    "time": 390,
+    "challenge": "Desert Island Disc 3",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1051,
+    "artist": "Lloyd Cole and the Commotions",
+    "title": "Forest Fire",
+    "album": "Rattlesnakes",
+    "year": 1984,
+    "time": 273,
+    "challenge": "Desert Island Disc 3",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1052,
+    "artist": "Oasis",
+    "title": "Cast No Shadow",
+    "album": "(What's the Story) Morning Glory?",
+    "year": 1995,
+    "time": 291,
+    "challenge": "Desert Island Disc 3",
+    "chooser": "David"
+  },
+  {
+    "id": 1053,
+    "artist": "David Bowie",
+    "title": "Fame",
+    "album": "Young Americans",
+    "year": 1975,
+    "time": 252,
+    "challenge": "Desert Island Disc 3",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1054,
+    "artist": "David Bowie",
+    "title": "Rock 'n' Roll Suicide",
+    "album": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+    "year": 1972,
+    "time": 178,
+    "challenge": "Desert Island Disc 3",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1055,
+    "artist": "Lindisfarne",
+    "title": "No Time to Lose",
+    "album": "Single",
+    "year": 1971,
+    "time": 196,
+    "challenge": "Years 11-20",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1056,
+    "artist": "T. Rex",
+    "title": "Get It On",
+    "album": "Electric Warrior",
+    "year": 1971,
+    "time": 265,
+    "challenge": "Years 11-20",
+    "chooser": "David"
+  },
+  {
+    "id": 1057,
+    "artist": "Eurythmics",
+    "title": "There Must Be an Angel (Playing with My Heart)",
+    "album": "Be Yourself Tonight",
+    "year": 1985,
+    "time": 272,
+    "challenge": "Years 11-20",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1058,
+    "artist": "Sex Pistols",
+    "title": "God Save the Queen",
+    "album": "Never Mind the Bollocks, Here's the Sex Pistols",
+    "year": 1977,
+    "time": 200,
+    "challenge": "Years 11-20",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1059,
+    "artist": "Duran Duran",
+    "title": "Is There Something I Should Know?",
+    "album": "Single",
+    "year": 1983,
+    "time": 251,
+    "challenge": "Years 11-20",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1060,
+    "artist": "Simon & Garfunkel",
+    "title": "Bridge over Troubled Water",
+    "album": "Bridge over Troubled Water",
+    "year": 1970,
+    "time": 292,
+    "challenge": "Desert Island Disc 4",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1061,
+    "artist": "The Byrds",
+    "title": "The Bells of Rhymney",
+    "album": "Mr. Tambourine Man",
+    "year": 1965,
+    "time": 210,
+    "challenge": "Desert Island Disc 4",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1062,
+    "artist": "David Bowie",
+    "title": "Kooks",
+    "album": "Hunky Dory",
+    "year": 1971,
+    "time": 173,
+    "challenge": "Desert Island Disc 4",
+    "chooser": "David"
+  },
+  {
+    "id": 1063,
+    "artist": "Grace Jones",
+    "title": "Jones the Rhythm",
+    "album": "Slave to the Rhythm",
+    "year": 1985,
+    "time": 266,
+    "challenge": "Desert Island Disc 4",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1064,
+    "artist": "Kraftwerk",
+    "title": "Computer World",
+    "album": "Computer World",
+    "year": 1981,
+    "time": 305,
+    "challenge": "Desert Island Disc 4",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1065,
+    "artist": "Emmylou Harris",
+    "title": "Pancho & Lefty",
+    "album": "Luxury Liner",
+    "year": 1976,
+    "time": 290,
+    "challenge": "Years 21-30",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1066,
+    "artist": "The Smiths",
+    "title": "There Is a Light That Never Goes Out",
+    "album": "The Queen Is Dead",
+    "year": 1986,
+    "time": 242,
+    "challenge": "Years 21-30",
+    "chooser": "David"
+  },
+  {
+    "id": 1067,
+    "artist": "Black Box",
+    "title": "Ride on Time",
+    "album": "Dreamland",
+    "year": 1989,
+    "time": 277,
+    "challenge": "Years 21-30",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1068,
+    "artist": "Paul Simon",
+    "title": "Graceland",
+    "album": "Graceland",
+    "year": 1986,
+    "time": 288,
+    "challenge": "Years 21-30",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1069,
+    "artist": "George Michael",
+    "title": "Praying for Time",
+    "album": "Listen Without Prejudice Vol. 1",
+    "year": 1990,
+    "time": 281,
+    "challenge": "Years 21-30",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1070,
+    "artist": "The Rolling Stones",
+    "title": "Under My Thumb",
+    "album": "Aftermath",
+    "year": 1966,
+    "time": 221,
+    "challenge": "Desert Island Disc 5",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1071,
+    "artist": "The Doors",
+    "title": "The End",
+    "album": "The Doors",
+    "year": 1966,
+    "time": 701,
+    "challenge": "Desert Island Disc 5",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1072,
+    "artist": "Talking Heads",
+    "title": "Born Under Punches",
+    "album": "Remain in Light",
+    "year": 1980,
+    "time": 346,
+    "challenge": "Desert Island Disc 5",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1073,
+    "artist": "Genesis",
+    "title": "You Have Your Own Special Way",
+    "album": "Wind & Wuthering",
+    "year": 1977,
+    "time": 259,
+    "challenge": "Desert Island Disc 5",
+    "chooser": "David"
+  },
+  {
+    "id": 1074,
+    "artist": "Level 42",
+    "title": "World Machine",
+    "album": "World Machine",
+    "year": 1985,
+    "time": 314,
+    "challenge": "Desert Island Disc 5",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1075,
+    "artist": "Reba McEntire",
+    "title": "The Greatest Man I Never Knew",
+    "album": "For My Broken Heart",
+    "year": 1992,
+    "time": 194,
+    "challenge": "Years 40s",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1076,
+    "artist": "Kasabian",
+    "title": "Underdog",
+    "album": "West Ryder Pauper Lunatic Asylum",
+    "year": 2009,
+    "time": 276,
+    "challenge": "Years 40s",
+    "chooser": "David"
+  },
+  {
+    "id": 1077,
+    "artist": "Oasis",
+    "title": "The Importance of Being Idle",
+    "album": "Don't Believe the Truth",
+    "year": 2005,
+    "time": 219,
+    "challenge": "Years 40s",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1078,
+    "artist": "Mumford & Sons",
+    "title": "The Cave",
+    "album": "Sigh No More",
+    "year": 2009,
+    "time": 217,
+    "challenge": "Years 40s",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1079,
+    "artist": "Justice",
+    "title": "D.A.N.C.E.",
+    "album": "Cross",
+    "year": 2007,
+    "time": 242,
+    "challenge": "Years 40s",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1080,
+    "artist": "Simon & Garfunkel",
+    "title": "Bookends Theme",
+    "album": "Bookends",
+    "year": 1968,
+    "time": 79,
+    "challenge": "Desert Island Disc 6",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1081,
+    "artist": "The Verve",
+    "title": "Sonnet",
+    "album": "Urban Hymns",
+    "year": 1997,
+    "time": 261,
+    "challenge": "Desert Island Disc 6",
+    "chooser": "David"
+  },
+  {
+    "id": 1082,
+    "artist": "David Bowie",
+    "title": "Fill Your Heart",
+    "album": "Hunky Dory",
+    "year": 1971,
+    "time": 187,
+    "challenge": "Desert Island Disc 6",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1083,
+    "artist": "Brian Eno and David Byrne",
+    "title": "The Jezebel Spirit",
+    "album": "My Life in the Bush of Ghosts",
+    "year": 1981,
+    "time": 295,
+    "challenge": "Desert Island Disc 6",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1084,
+    "artist": "Led Zeppelin",
+    "title": "Over the Hills and Far Away",
+    "album": "Houses of the Holy",
+    "year": 1973,
+    "time": 290,
+    "challenge": "Desert Island Disc 6",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1085,
+    "artist": "Paul Weller",
+    "title": "The Soul Searchers",
+    "album": "True Meanings",
+    "year": 2018,
+    "time": 302,
+    "challenge": "Years 50s",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1086,
+    "artist": "The Beatles",
+    "title": "Real Love",
+    "album": "Anthology 2",
+    "year": 1996,
+    "time": 234,
+    "challenge": "Years 50s",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1087,
+    "artist": "Noel Gallagher's High Flying Birds",
+    "title": "Lock All the Doors",
+    "album": "Chasing Yesterday",
+    "year": 2015,
+    "time": 221,
+    "challenge": "Years 50s",
+    "chooser": "David"
+  },
+  {
+    "id": 1088,
+    "artist": "TILAR",
+    "title": "Talk Like That",
+    "album": "Over the Moon",
+    "year": 2022,
+    "time": 236,
+    "challenge": "Years 50s",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1089,
+    "artist": "David Bowie",
+    "title": "I Can't Give Everything Away",
+    "album": "Blackstar",
+    "year": 2016,
+    "time": 347,
+    "challenge": "Years 50s",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1090,
+    "artist": "Lindisfarne",
+    "title": "Winter Song",
+    "album": "Nicely Out of Tune",
+    "year": 1970,
+    "time": 309,
+    "challenge": "Desert Island Disc 7",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1091,
+    "artist": "New Order",
+    "title": "World",
+    "album": "Republic",
+    "year": 1993,
+    "time": 218,
+    "challenge": "Desert Island Disc 7",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1092,
+    "artist": "Led Zeppelin",
+    "title": "Rock and Roll",
+    "album": "Led Zeppelin IV",
+    "year": 1971,
+    "time": 220,
+    "challenge": "Desert Island Disc 7",
+    "chooser": "David"
+  },
+  {
+    "id": 1093,
+    "artist": "The Beatles",
+    "title": "Within You Without You",
+    "album": "Sgt. Pepper's Lonely Hearts Club Band",
+    "year": 1967,
+    "time": 305,
+    "challenge": "Desert Island Disc 7",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1094,
+    "artist": "Scritti Politti",
+    "title": "Absolute",
+    "album": "Cupid & Psyche 85",
+    "year": 1985,
+    "time": 265,
+    "challenge": "Desert Island Disc 7",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1095,
+    "artist": "Lola Young",
+    "title": "Messy",
+    "album": "This Wasn't Meant for You Anyway",
+    "year": 2024,
+    "time": 288,
+    "challenge": "Years 60s",
+    "chooser": "David"
+  },
+  {
+    "id": 1096,
+    "artist": "U2",
+    "title": "Scars",
+    "album": "Easter Lily EP",
+    "year": 2026,
+    "time": 317,
+    "challenge": "Years 60s",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1097,
+    "artist": "Matthew Sweet and Susanna Hoffs",
+    "title": "And Your Bird Can Sing",
+    "album": "Under the Covers, Vol. 1",
+    "year": 2006,
+    "time": 130,
+    "challenge": "Years 60s",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1098,
+    "artist": "Confidence Man & DJ Seinfeld",
+    "title": "Now U Do",
+    "album": "ConMan Club Classics Vol. 1",
+    "year": 2023,
+    "time": 214,
+    "challenge": "Years 60s",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1099,
+    "artist": "Jade",
+    "title": "Fantasy",
+    "album": "That's Showbiz Baby!",
+    "year": 2024,
+    "time": 216,
+    "challenge": "Years 60s",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1100,
+    "artist": "ABBA",
+    "title": "Our Last Summer",
+    "album": "Super Trooper",
+    "year": 1980,
+    "time": 259,
+    "challenge": "Desert Island Disc 8",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1101,
+    "artist": "Radiohead",
+    "title": "Paranoid Android",
+    "album": "OK Computer",
+    "year": 1997,
+    "time": 387,
+    "challenge": "Desert Island Disc 8",
+    "chooser": "David"
+  },
+  {
+    "id": 1102,
+    "artist": "Pet Shop Boys",
+    "title": "I Want a Dog",
+    "album": "Introspective",
+    "year": 1988,
+    "time": 375,
+    "challenge": "Desert Island Disc 8",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1103,
+    "artist": "Bob Dylan",
+    "title": "Shelter from the Storm",
+    "album": "Blood on the Tracks",
+    "year": 1975,
+    "time": 302,
+    "challenge": "Desert Island Disc 8",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1104,
+    "artist": "Nina Hagen Band",
+    "title": "Naturträne",
+    "album": "Nina Hagen Band",
+    "year": 1978,
+    "time": 245,
+    "challenge": "Desert Island Disc 8",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1105,
+    "artist": "Ella Langley",
+    "title": "Choosin' Texas",
+    "album": "Dandelion",
+    "year": 2025,
+    "time": 232,
+    "challenge": "Discovered this year",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1106,
+    "artist": "Holy Groove",
+    "title": "Psalm 23 - Shepherd of My Blues",
+    "album": "Psalm in Blues Vol. 2",
+    "year": 2025,
+    "time": 217,
+    "challenge": "Discovered this year",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1107,
+    "artist": "Lady Gaga (with Bruno Mars)",
+    "title": "Die with a Smile",
+    "album": "Mayhem",
+    "year": 2024,
+    "time": 251,
+    "challenge": "Discovered this year",
+    "chooser": "David"
+  },
+  {
+    "id": 1108,
+    "artist": "The Fall",
+    "title": "Big New Prinz",
+    "album": "I Am Curious Oranj",
+    "year": 1988,
+    "time": 205,
+    "challenge": "Discovered this year",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1109,
+    "artist": "Tom Misch",
+    "title": "Red Moon",
+    "album": "Single",
+    "year": 2025,
+    "time": 212,
+    "challenge": "Discovered this year",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1110,
+    "artist": "Joan Baez",
+    "title": "One Too Many Mornings",
+    "album": "Any Day Now",
+    "year": 1968,
+    "time": 203,
+    "challenge": "Desert Island Disc 9",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1111,
+    "artist": "Michael Jackson",
+    "title": "Human Nature",
+    "album": "Thriller",
+    "year": 1982,
+    "time": 246,
+    "challenge": "Desert Island Disc 9",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1112,
+    "artist": "The Clash",
+    "title": "The Card Cheat",
+    "album": "London Calling",
+    "year": 1979,
+    "time": 231,
+    "challenge": "Desert Island Disc 9",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1113,
+    "artist": "Fleetwood Mac",
+    "title": "Songbird",
+    "album": "Rumours",
+    "year": 1977,
+    "time": 320,
+    "challenge": "Desert Island Disc 9",
+    "chooser": "David"
+  },
+  {
+    "id": 1114,
+    "artist": "Nirvana",
+    "title": "Something in the Way",
+    "album": "Nevermind",
+    "year": 1991,
+    "time": 232,
+    "challenge": "Desert Island Disc 9",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1115,
+    "artist": "Robyn Stapleton",
+    "title": "My Love is Like a Red, Red Rose",
+    "album": "The Songs of Robert Burns",
+    "year": 2017,
+    "time": 168,
+    "challenge": "Pre-20th century",
+    "chooser": "David"
+  },
+  {
+    "id": 1116,
+    "artist": "Eddie Reader",
+    "title": "Ae Fond Kiss",
+    "album": "The Songs of Robert Burns",
+    "year": 2012,
+    "time": 395,
+    "challenge": "Pre-20th century",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1117,
+    "artist": "Hildegard Von Bingen, Anna Sandström, Christoper Monks",
+    "title": "Spiritus Sanctus Vivificans",
+    "album": "Naked Byrd Two",
+    "year": 2010,
+    "time": 170,
+    "challenge": "Pre-20th century",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1118,
+    "artist": "FestspielOrchester Göttingen",
+    "title": "Hornpipe",
+    "album": "Water Music (HWV 348–350)",
+    "year": 2016,
+    "time": 189,
+    "challenge": "Pre-20th century",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1119,
+    "artist": "The Royal Scots Dragoon Guards",
+    "title": "Amazing Grace",
+    "album": "Spirit of the Glen",
+    "year": 1972,
+    "time": 204,
+    "challenge": "Pre-20th century",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1120,
+    "artist": "The Beatles",
+    "title": "If I Fell",
+    "album": "A Hard Day's Night",
+    "year": 1964,
+    "time": 144,
+    "challenge": "Bonus - any of the 9",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1121,
+    "artist": "Lloyd Cole and the Commotions",
+    "title": "Are You Ready to Be Heartbroken?",
+    "album": "Rattlesnakes",
+    "year": 1984,
+    "time": 186,
+    "challenge": "Bonus - any of the 9",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1122,
+    "artist": "Oasis",
+    "title": "Morning Glory",
+    "album": "(What's the Story) Morning Glory?",
+    "year": 1995,
+    "time": 303,
+    "challenge": "Bonus - any of the 9",
+    "chooser": "David"
+  },
+  {
+    "id": 1123,
+    "artist": "Brian Eno and David Byrne",
+    "title": "Help Me Somebody",
+    "album": "My Life in the Bush of Ghosts",
+    "year": 1981,
+    "time": 258,
+    "challenge": "Bonus - any of the 9",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1124,
+    "artist": "Scritti Politti",
+    "title": "The Word Girl",
+    "album": "Cupid & Psyche 85",
+    "year": 1985,
+    "time": 264,
+    "challenge": "Bonus - any of the 9",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1125,
+    "artist": "U2",
+    "title": "Mysterious Ways",
+    "album": "Achtung Baby",
+    "year": 1991,
+    "time": 244,
+    "challenge": "20th century",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1126,
+    "artist": "Linda Ronstadt",
+    "title": "Poor Poor Pitiful Me",
+    "album": "Simple Dreams",
+    "year": 1977,
+    "time": 222,
+    "challenge": "20th century",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1127,
+    "artist": "Rufus and Chaka Khan",
+    "title": "Ain't Nobody",
+    "album": "Stompin' at the Savoy – Live",
+    "year": 1983,
+    "time": 281,
+    "challenge": "20th century",
+    "chooser": "David"
+  },
+  {
+    "id": 1128,
+    "artist": "Herbie Hancock",
+    "title": "Watermelon Man",
+    "album": "Takin' Off",
+    "year": 1962,
+    "time": 429,
+    "challenge": "20th century",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1129,
+    "artist": "The Beatles",
+    "title": "She Loves You",
+    "album": "Single",
+    "year": 1963,
+    "time": 139,
+    "challenge": "20th century",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1130,
+    "artist": "Martha Tilston",
+    "title": "Red",
+    "album": "Bimbling",
+    "year": 2004,
+    "time": 296,
+    "challenge": "21st century",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1131,
+    "artist": "Lady Gaga",
+    "title": "Bad Romance",
+    "album": "The Fame Monster",
+    "year": 2009,
+    "time": 294,
+    "challenge": "21st century",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1132,
+    "artist": "MonaLisa Twins",
+    "title": "For No One",
+    "album": "The MonaLisa Twins Club Duo Sessions III",
+    "year": 2025,
+    "time": 132,
+    "challenge": "21st century",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1133,
+    "artist": "Lewis Capaldi",
+    "title": "Before You Go",
+    "album": "Divinely Uninspired to a Hellish Extent",
+    "year": 2019,
+    "time": 216,
+    "challenge": "21st century",
+    "chooser": "David"
+  },
+  {
+    "id": 1134,
+    "artist": "Sigue Sigue Sputnik",
+    "title": "21st Century Boy",
+    "album": "Flaunt It",
+    "year": 1986,
+    "time": 310,
+    "challenge": "21st century",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1135,
+    "artist": "Phoebe Bridgers",
+    "title": "Still Standing",
+    "album": "Lost Weekend",
+    "year": 2026,
+    "time": 236,
+    "challenge": "Discovered this year 2",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1136,
+    "artist": "Donovan",
+    "title": "The Song of Wandering Aengus",
+    "album": "HMS Donovan",
+    "year": 1971,
+    "time": 236,
+    "challenge": "Discovered this year 2",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1137,
+    "artist": "Say She She & Asha Puthli",
+    "title": "Pawa!",
+    "album": "Single",
+    "year": 2026,
+    "time": 247,
+    "challenge": "Discovered this year 2",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1138,
+    "artist": "Jess Glynne",
+    "title": "I'll Be There",
+    "album": "Always In Between",
+    "year": 2018,
+    "time": 194,
+    "challenge": "Discovered this year 2",
+    "chooser": "David"
+  },
+  {
+    "id": 1139,
+    "artist": "Barbara Dane",
+    "title": "It Isn't Nice",
+    "album": "Barbara Dane and the Chambers Brothers",
+    "year": 1966,
+    "time": 249,
+    "challenge": "Discovered this year 2",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1140,
+    "artist": "Greg Koch and the Koch-Marshall Trio",
+    "title": "Since I've Been Loving You",
+    "album": "Larger Than Life Live!",
+    "year": 2026,
+    "time": 478,
+    "challenge": "Discovered this year 3",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1141,
+    "artist": "Link Wray & His Ray Men",
+    "title": "Rumble",
+    "album": "Single",
+    "year": 1958,
+    "time": 144,
+    "challenge": "Discovered this year 3",
+    "chooser": "David"
+  },
+  {
+    "id": 1142,
+    "artist": "Sharon Van Etten",
+    "title": "Every Time the Sun Comes Up",
+    "album": "Are We There",
+    "year": 2014,
+    "time": 263,
+    "challenge": "Discovered this year 3",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1143,
+    "artist": "The Jay Ungar & Molly Mason Family Band",
+    "title": "Ashokan Farewell",
+    "album": "The Civil War (Original Soundtrack Recording)",
+    "year": 1990,
+    "time": 245,
+    "challenge": "Discovered this year 3",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1144,
+    "artist": "Good Health Good Wealth",
+    "title": "Full Circle",
+    "album": "This Time Next Year We'll Be Millionaires",
+    "year": 2024,
+    "time": 198,
+    "challenge": "Discovered this year 3",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1145,
+    "artist": "Queen",
+    "title": "We Will Rock You",
+    "album": "News of the World",
+    "year": 1977,
+    "time": 121,
+    "challenge": "Concert opener",
+    "chooser": "Gary"
+  },
+  {
+    "id": 1146,
+    "artist": "The Rolling Stones",
+    "title": "Heaven",
+    "album": "Tattoo You",
+    "year": 1981,
+    "time": 263,
+    "challenge": "Concert opener",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1147,
+    "artist": "Sex Pistols",
+    "title": "Silly Thing",
+    "album": "The Great Rock 'n' Roll Swindle",
+    "year": 1979,
+    "time": 191,
+    "challenge": "Concert opener",
+    "chooser": "David"
+  },
+  {
+    "id": 1148,
+    "artist": "Linda Ronstadt",
+    "title": "Tracks Of My Tears",
+    "album": "Prisoner in Disguise",
+    "year": 1975,
+    "time": 225,
+    "challenge": "Concert opener",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1149,
+    "artist": "Simple Minds",
+    "title": "Waterfront",
+    "album": "Sparkle in the Rain",
+    "year": 1984,
+    "time": 289,
+    "challenge": "Concert opener",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1150,
+    "artist": "Thin Lizzy",
+    "title": "Cowboy Song",
+    "album": "Jailbreak",
+    "year": 1976,
+    "time": 316,
+    "challenge": "Close concert",
+    "chooser": "David"
+  },
+  {
+    "id": 1151,
+    "artist": "Joy Division",
+    "title": "Love Will Tear Us Apart",
+    "album": "Single",
+    "year": 1980,
+    "time": 198,
+    "challenge": "Close concert",
+    "chooser": "Nick"
+  },
+  {
+    "id": 1152,
+    "artist": "Jackson Browne",
+    "title": "Stay",
+    "album": "Running on Empty",
+    "year": 1977,
+    "time": 208,
+    "challenge": "Close concert",
+    "chooser": "Derek"
+  },
+  {
+    "id": 1153,
+    "artist": "U2",
+    "title": "Bad",
+    "album": "The Unforgettable Fire",
+    "year": 1984,
+    "time": 369,
+    "challenge": "Close concert",
+    "chooser": "Paul"
+  },
+  {
+    "id": 1154,
+    "artist": "Queen",
+    "title": "We Are the Champions",
+    "album": "News of the World",
+    "year": 1977,
+    "time": 179,
+    "challenge": "Close concert",
+    "chooser": "Gary"
   }
 ]
